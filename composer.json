@@ -13,10 +13,6 @@
         "source": "https://github.com/hitechcloudvn/hitechcloud-status-page-laravel",
         "docs": "https://developers.hitechcloud.vn/sdk"
     },
-    "repositories": [
-        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-status-page-sdk"},
-        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
-    ],
     "require": {
         "php": "^8.2",
         "hitechcloud/status-page-sdk": "^0.1",
